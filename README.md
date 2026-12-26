@@ -12,6 +12,14 @@ A lightweight AI chatbot built with Streamlit, FastAPI, and LangChain. Choose a 
 - Custom system prompt, with a helpful default when left blank
 - Command-line prompt mode in `ai_agent.py`
 
+##Project Screenshot
+
+The AI Chatbot Agent interface lets users define a system prompt, choose a model provider and model, optionally enable web search, and submit a query.
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d5bdb91b-9ca0-457d-aa1c-6dc2791a442f" />
+
+
+
+
 ## Project files
 
 - `frontdend.py` — Streamlit user interface (filename as provided)
