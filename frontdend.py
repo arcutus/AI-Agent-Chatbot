@@ -1,7 +1,7 @@
 import streamlit as st
 
 st.set_page_config(page_title="LangGraph Agent UI", layout="centered", page_icon="🤖")
-st.title("AI Chatbot Agents")
+st.title("AI Chatbot Agent")
 st.write("Create and Interact with AI agents using different models and providers.")
 
 system_prompt = st.text_area("Define your AI Agent's System Prompt", height=70, placeholder="Type your system prompt here...")
